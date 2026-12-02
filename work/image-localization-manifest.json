@@ -13620,6 +13620,21 @@
           "reason": "Correct Figure 1 to publisher scatterplot; old full-size file was another copy of Figure 2"
         }
       ]
+    },
+    {
+      "path": "content/article/covid-was-praxeological-test-too-many-libertarians-failed.md",
+      "title": "Covid был праксеологическим тестом. Многие либертарианцы его провалили",
+      "date": "2026-12-02T09:10:34+03:00",
+      "permalink": "https://mises.in.ua/article/covid-was-praxeological-test-too-many-libertarians-failed/",
+      "embedded": [
+        "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-09/AdobeStock_Covid%20test.jpeg.webp?h=1240a88b&itok=zGKwiNtS"
+      ],
+      "urls": [
+        "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-09/AdobeStock_Covid%20test.jpeg.webp?h=1240a88b&itok=zGKwiNtS"
+      ],
+      "unmatched": [],
+      "source_sha256": "ec268a2496fc2e1641ec9a88ffbae191fde742ebebb383564d6a23706b9ebb47",
+      "rewritten_sha256": "558fe1ca410dafb8396e4a9032f74789186e1c945409f710e5b5bb68623955a7"
     }
   ],
   "results": {
@@ -37527,6 +37542,15 @@
         "bytes": 35687,
         "source": "live",
         "download_url": "https://thedailyeconomy.org/wp-content/uploads/2026/11/image-11-768x460.png"
+      }
+    },
+    "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-09/AdobeStock_Covid%20test.jpeg.webp?h=1240a88b&itok=zGKwiNtS": {
+      "live": {
+        "local_url": "/images/articles/e32ec16c38c5d5ffd0d9d4ee69527c8edce0a913c1f5b1eca0797e5acfe14015.webp",
+        "sha256": "e32ec16c38c5d5ffd0d9d4ee69527c8edce0a913c1f5b1eca0797e5acfe14015",
+        "bytes": 15130,
+        "source": "live",
+        "download_url": "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-09/AdobeStock_Covid%20test.jpeg.webp?h=1240a88b&itok=zGKwiNtS"
       }
     }
   }
