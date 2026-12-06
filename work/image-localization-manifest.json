@@ -13635,6 +13635,21 @@
       "unmatched": [],
       "source_sha256": "ec268a2496fc2e1641ec9a88ffbae191fde742ebebb383564d6a23706b9ebb47",
       "rewritten_sha256": "558fe1ca410dafb8396e4a9032f74789186e1c945409f710e5b5bb68623955a7"
+    },
+    {
+      "path": "content/article/why-poor-could-not-vote-early-america.md",
+      "title": "Почему бедные не могли голосовать в ранней Америке",
+      "date": "2026-12-04T04:41:25+03:00",
+      "permalink": "https://mises.in.ua/article/why-poor-could-not-vote-early-america/",
+      "embedded": [
+        "https://cdn.mises.org/styles/responsive_4_3_380w/s3/static-page/img/ballot1_0.PNG.webp?itok=aNViRp8v"
+      ],
+      "urls": [
+        "https://cdn.mises.org/styles/responsive_4_3_380w/s3/static-page/img/ballot1_0.PNG.webp?itok=aNViRp8v"
+      ],
+      "unmatched": [],
+      "source_sha256": "e542ab5be0bd6a4819f4bf4e7688289af79c7fa08da6ac81f888114784bf0088",
+      "rewritten_sha256": "ec8490d6925d8f688c4099055400163a765ce870dd5ce2389cc454a788c46391"
     }
   ],
   "results": {
@@ -37551,6 +37566,15 @@
         "bytes": 15130,
         "source": "live",
         "download_url": "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-09/AdobeStock_Covid%20test.jpeg.webp?h=1240a88b&itok=zGKwiNtS"
+      }
+    },
+    "https://cdn.mises.org/styles/responsive_4_3_380w/s3/static-page/img/ballot1_0.PNG.webp?itok=aNViRp8v": {
+      "live": {
+        "local_url": "/images/articles/a718ff8e9a182e5ef99ac2bb9582b659e3c281c8f04e1c74fab9e9910de3f156.webp",
+        "sha256": "a718ff8e9a182e5ef99ac2bb9582b659e3c281c8f04e1c74fab9e9910de3f156",
+        "bytes": 2866,
+        "source": "live",
+        "download_url": "https://cdn.mises.org/styles/responsive_4_3_380w/s3/static-page/img/ballot1_0.PNG.webp?itok=aNViRp8v"
       }
     }
   }
