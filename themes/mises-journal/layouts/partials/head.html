@@ -11,6 +11,9 @@
   {{ $description = partial "excerpt.html" . }}
 {{ end }}
 <meta charset="utf-8">
+{{ if hugo.IsProduction }}
+  {{ partial "google_analytics.html" . }}
+{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $pageTitle }} | {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ $description }}">
