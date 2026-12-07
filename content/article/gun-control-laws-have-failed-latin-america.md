@@ -12,7 +12,7 @@ draft = false
 Общеизвестно, что в Латинской Америке процветает насилие. Результаты
 последнего рейтинга Гражданского совета по общественной безопасности и
 уголовному правосудию (CCSPJP)
-([Citizen's Council for Public Security and Criminal Justice](www.seguridadjusticiaypaz.org.mx/biblioteca/prensa/send/6-prensa/239-las-50-ciudades-mas-violentas-del-mundo-2016-metodologia))
+([Citizen's Council for Public Security and Criminal Justice](https://web.archive.org/web/20170818211924/http://www.seguridadjusticiaypaz.org.mx:80/biblioteca/prensa/send/6-prensa/239-las-50-ciudades-mas-violentas-del-mundo-2016-metodologia))
 еще раз это подтвердили. Согласно этим данным, 10
 городов мира с наивысшим уровнем насилия находятся именно в Латинской
 Америке. Кроме этого, Латинская Америка может «похвастаться» наличием
@@ -48,7 +48,7 @@ draft = false
 ## Бразилия
 
 Города Бразилии лидируют на планете по уровню насилия,
-[19 из них](www.insightcrime.org/news-briefs/latin-america-dominates-world-50-deadliest-cities)
+[19 из них](https://insightcrime.org/news/brief/latin-america-dominates-world-50-deadliest-cities/)
 числятся в топ-50 по версии CCSPJP. Высокий уровень преступности в
 Бразилии заставил бразильских политиков применять самые жестокие меры в
 попытках подавить преступность. Начиная с 1990-х годов Бразилия приняла
@@ -68,12 +68,12 @@ draft = false
 
 В Колумбии также крайне высокий уровень насилия. Жестокие столкновения
 группировки
-[Revolutionary Armed Forces of Colombia](www.bbc.com/news/world-latin-america-36605769)
+[Revolutionary Armed Forces of Colombia](https://www.bbc.com/news/world-latin-america-36605769)
 (Farc) и
 [наркокартелей](https://en.wikipedia.org/wiki/Drug_barons_of_Colombia)
 за последние несколько десятилетий стали нормальным
 явлением в Колумбии. Хотя колумбийский президент Альваро Урибе
-[принял меры](www.bbc.com/news/world-latin-america-10841425),
+[принял меры](https://www.bbc.com/news/world-latin-america-10841425),
 которые сыграли значительную роль в сокращении организованной
 преступности и партизанской войны в первом десятилетии XXI века,
 Колумбия остается одной из самых жестоких стран в регионе. Четыре города
@@ -88,7 +88,7 @@ draft = false
 
 Гражданские лица от 18 лет и старше могут приобрести и носить пистолеты
 и ружья
-[малого калибра](www.as-coa.org/articles/explainer-gun-laws-latin-americas-six-largest-economies#colombia),
+[малого калибра](https://web.archive.org/web/20170829043720/http://www.as-coa.org/articles/explainer-gun-laws-latin-americas-six-largest-economies#colombia),
 для этого необходима лицензия. Однако
 пистолеты больших калибров и полуавтоматические пистолеты более высокого
 калибра запрещены и могут приобретаться только в случае «исключительных
@@ -103,7 +103,7 @@ draft = false
 Источник[^fn2]: https://www.unodc.org/documents/gsh/pdfs/2014\_GLOBAL\_HOMICIDE\_BOOK\_web.pdf
 
 По результатам
-[исследования, проведенного в 2014 году](www.eltiempo.com/archivo/documento/CMS-14002417),
+[исследования, проведенного в 2014 году](https://www.eltiempo.com/archivo/documento/CMS-14002417),
 более 500 000
 единиц легального огнестрельного оружия находится у более чем 400 000
 владельцев, причем большая половина из них находится в руках частной
@@ -117,11 +117,11 @@ draft = false
 контроле над оружием.
 
 В стране есть лишь
-[один официальный магазин оружия](www.washingtonpost.com/wp-dyn/content/article/2010/12/28/AR2010122803644.html),
+[один официальный магазин оружия](https://www.washingtonpost.com/archive/national/2010/12/29/only-one-gun-store-but-no-dearth-of-weapons/e99c02aa-12f1-11e0-b808-bc8baf2e800b/),
 расположенный в
 столице (Мехико), поэтому законопослушным гражданам очень сложно его
 приобрести. Потенциальные покупатели должны предоставлять рекомендации и
-[доказывать законность своих доходов](www.washingtonpost.com/wp-dyn/content/article/2010/12/28/AR2010122803644.html),
+[доказывать законность своих доходов](https://www.washingtonpost.com/archive/national/2010/12/29/only-one-gun-store-but-no-dearth-of-weapons/e99c02aa-12f1-11e0-b808-bc8baf2e800b/),
 также их фотографируют и снимают
 отпечатки пальцев. И только после прохождения всех этих процедур они
 могут купить одну единицу огнестрельного оружия.
@@ -130,7 +130,7 @@ draft = false
 огромное его количество находится в руках мексиканских преступников.
 Для мексиканцев такая ситуация плоха и опасна, поскольку зачастую они
 вынуждены полагаться на милость
-[мощных наркокартелей](www.bbc.com/news/world-latin-america-40480405).
+[мощных наркокартелей](https://www.bbc.com/news/world-latin-america-40480405).
 
 ## Венесуэла
 
@@ -145,14 +145,14 @@ draft = false
 
 В 2012 году правительство Венесуэлы начало попытки обуздать
 зашкаливающий уровень преступности с
-[запрета частной собственности на огнестрельное оружие](www.bbc.com/news/world-latin-america-18288430).
+[запрета частной собственности на огнестрельное оружие](https://www.bbc.com/news/world-latin-america-18288430).
 Исследования показывают, что, хотя уровень
 преступности в Венесуэле был высок еще до запрета, принятые меры
 контроля над оружием, похоже,
 [не помогли его снизить](https://crimeresearch.org/2016/04/venezuela-homicide-rate-rose-after-2012-ban-on-private-ownership-of-guns/).
 
 Недавно венесуэльское правительство объявило
-[мобилизацию вооруженных граждан](www.businessinsider.com/ap-venezuelas-maduro-seeks-to-expand-armed-civilian-militias-2017-4)
+[мобилизацию вооруженных граждан](https://infonews.ca/news/1917746/venezuelas-maduro-seeks-to-expand-armed-civilian-militias/)
 в милицию (пообещав милиционерам оружие, - прим. ред.). Таким
 образом, теперь венесуэльцам имеет смысл носить оружие не только для
 защиты от обычных преступников, но и от правительства, которое имеет

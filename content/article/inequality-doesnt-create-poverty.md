@@ -45,7 +45,7 @@ Oxfam в значительной мере представляет собой �
 
 Однако даже это утверждение является спорным. В статье, вышедшей в
 Fusion, Феликс Салмон
-[акцентирует внимание](fusion.net/story/380433/oxfams-davos-wealth-inequality-wrong-misleading/)
+[акцентирует внимание](https://web.archive.org/web/20170323103730/http://fusion.net:80/story/380433/oxfams-davos-wealth-inequality-wrong-misleading/)
 на том, что способы расчета
 богатства, которыми воспользовались авторы отчёта, имеют слабое
 отношение к реальности: 
@@ -77,7 +77,7 @@ Fusion, Феликс Салмон
 
 ## Глобальная бедность уменьшается
 
-[Как показано здесь](data.worldbank.org/topic/poverty),
+[Как показано здесь](https://data.worldbank.org/topic/poverty),
 в глобальных масштабах уровень нищеты
 [снижается на протяжении десятилетий](https://mises.org/blog/extreme-poverty-worldwide-has-plummeted-market-economics-has-spread): 
 
@@ -91,7 +91,7 @@ Fusion, Феликс Салмон
 А что можно сказать по поводу более осязаемых проблем, вроде голода и
 недоедания? Что ж, за последние десятилетия показатель, характеризующий
 эти явления, также
-[существенно понизился](www.fao.org/news/story/en/item/288229/icode/).
+[существенно понизился](https://www.fao.org/newsroom/detail/World-hunger-falls-to-under-800-million-eradication-is-next-goal/en).
 [В соответствии с информацией](http://www.fao.org/faostat/en/#data/FS),
 предоставленной Продовольственной и сельскохозяйственной организацией
 ООН, мы можем увидеть следующее: 
@@ -113,14 +113,14 @@ Fusion, Феликс Салмон
 
 Как известно каждому родителю, уровень детской смертности - один из
 самых заметных и важных показателей благосостояния.
-[К счастью](data.worldbank.org/indicator/SH.DYN.MORT?end=2015&start=1990),
+[К счастью](https://data.worldbank.org/indicator/SH.DYN.MORT?end=2015&start=1990),
 как мы можем заметить, в этой сфере удалось достичь наибольшего прогресса: 
 
 ![](/inequality-doesnt-create-poverty/4.png)
 
 Но простое выживание вряд ли может считаться достаточным. Как обстоят
 дела с образованием? Что ж,
-[количество грамотных людей растёт](data.worldbank.org/indicator/SE.ADT.LITR.ZS): 
+[количество грамотных людей растёт](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS): 
 
 ![](/inequality-doesnt-create-poverty/5.png)
 

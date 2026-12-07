@@ -25,7 +25,7 @@ draft = false
 [ограничение доступа бедных к финансовым услугам](https://danieljmitchell.wordpress.com/2012/04/19/world-bank-study-shows-how-anti-money-laundering-rules-hurt-the-poor/).
 
 Сейчас у нас появилось ещё больше доказательств того, что эти законы не
-имеют никакого смысла. В [детальном исследовании](www.heritage.org/research/reports/2016/09/financial-privacy-in-a-free-society) для Heritage
+имеют никакого смысла. В [детальном исследовании](https://www.heritage.org/markets-and-finance/report/financial-privacy-free-society) для Heritage
 Foundation, Дэвид Бёртон и Норберт Майкл определили цену законов,
 постановлений и мандатов, которые, на первый взгляд, созданы для того,
 чтобы усложнить отмывание денег для жуликов, а на практике просто
@@ -151,7 +151,7 @@ Foundation, Дэвид Бёртон и Норберт Майкл определ�
 которая оказалась сконцентрированной в его руках, как это было
 в одиозной операции «Слабое место» администрации Обамы.
 
-[В другом отчёте](www.wsj.com/articles/losing-count-u-s-terror-rules-drive-money-underground-1459349211) *WSJ* объясняется, что эти правила усложнили для
+[В другом отчёте](https://www.wsj.com/articles/losing-count-u-s-terror-rules-drive-money-underground-1459349211) *WSJ* объясняется, что эти правила усложнили для
 правоохранительных органов задачу мониторинга людей, которые на самом
 деле могут замышлять плохие вещи.
 
@@ -212,7 +212,7 @@ Foundation, Дэвид Бёртон и Норберт Майкл определ�
 > существующее законодательство непрозрачно, а его применение
 > неэффективно».*
 
-Хотя, [как сообщает](www.thetimes.co.uk/tto/news/politics/article4543027.ece)
+Хотя, [как сообщает](https://www.thetimes.com/best-law-firms/profile-legal/article/suspicious-wealth-could-be-seized-jwbwdjn0kr5)
 газета *Times*, британское правительство в этих
 вопросах проявляет эксцентричную непоследовательность. Например, ваше
 имущество может быть экспроприировано, если вы не сможете доказать, что

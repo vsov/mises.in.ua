@@ -168,7 +168,7 @@ York Times*.
 уже после того, как миллионы людей распрощались с жизнями.
 
 Переизданно из
-[The Daily Beast](www.thedailybeast.com/how-rachel-carson-cost-millions-of-people-their-lives).
+[The Daily Beast](https://www.thedailybeast.com/how-rachel-carson-cost-millions-of-people-their-lives).
 
 Пол А. Оффит является профессором педиатрии и руководителем Центра
 информации о вакцинации филадельфийского Детского госпиталя. Он — автор

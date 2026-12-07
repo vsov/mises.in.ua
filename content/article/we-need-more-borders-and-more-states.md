@@ -69,7 +69,7 @@ draft = false
 [а способность венесуэльского режима арестовывать мелких предпринимателей и лавочников за «предательство», заканчивается там, где начинается колумбийская территория](https://mises.org/blog/what-makes-venezuela-different).
 
 Неудивительно, что ранее венесуэльская граница с Колумбией
-[была закрыта](www.npr.org/sections/parallels/2016/07/12/485651368/the-colombia-venezuela-border-open-to-smugglers-closed-to-the-desperate).
+[была закрыта](https://www.npr.org/sections/parallels/2016/07/12/485651368/the-colombia-venezuela-border-open-to-smugglers-closed-to-the-desperate).
 Видимо, венесуэльское государство ощущало, что на пограничных
 территориях слишком много свободы и контрабандисты и операторы черного
 рынка могут использовать границу с Колумбией, чтобы обойти жесткую

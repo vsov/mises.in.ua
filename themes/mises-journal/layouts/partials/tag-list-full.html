@@ -1,7 +1,7 @@
-{{ with .Params.tags }}
+{{ with .GetTerms "tags" }}
   <div class="tag-list">
     {{ range . }}
-      <a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a>
+      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
     {{ end }}
   </div>
 {{ end }}

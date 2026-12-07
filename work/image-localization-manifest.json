@@ -4372,25 +4372,12 @@
       "title": "Почему обычные люди поддерживают тоталитаристов  (часть II)",
       "date": "2024-05-15T13:29:05+03:00",
       "source_sha256": "a6290df27b37703c65229a14b96fa61d6e8a241649c6276536b503c2694245ae",
+      "rewritten_sha256": "e64de648fadc32e7f5738b870eee987b4dae016e8bce9e6fec7f75b7bcedad02",
       "urls": [
         "https://www.aier.org/wp-content/webpc-passthru.php?src=https://www.aier.org/wp-content/uploads/2023/12/Shutterstock_251930365-1536x975.jpg&nocache=1"
       ],
       "unmatched": [],
       "permalink": "https://mises.in.ua/article/why-ordinary-people-enable-totalitarians-part-2/",
-      "embedded": [
-        "https://www.aier.org/wp-content/webpc-passthru.php?src=https://www.aier.org/wp-content/uploads/2023/12/Shutterstock_251930365-1536x975.jpg&nocache=1"
-      ]
-    },
-    {
-      "path": "content/article/why-ordinary-people-enable-totalitarians.md",
-      "title": "Почему обычные люди поддерживают тоталитаристов  (часть II)",
-      "date": "2024-05-15T13:29:05+03:00",
-      "source_sha256": "42acb9f95c5faccadffca3be3b5f1cbc4e81b61da1d40cd7606d6df844585cbb",
-      "urls": [
-        "https://www.aier.org/wp-content/webpc-passthru.php?src=https://www.aier.org/wp-content/uploads/2023/12/Shutterstock_251930365-1536x975.jpg&nocache=1"
-      ],
-      "unmatched": [],
-      "permalink": "https://mises.in.ua/article/why-ordinary-people-enable-totalitarians/",
       "embedded": [
         "https://www.aier.org/wp-content/webpc-passthru.php?src=https://www.aier.org/wp-content/uploads/2023/12/Shutterstock_251930365-1536x975.jpg&nocache=1"
       ]
@@ -6648,7 +6635,7 @@
       "embedded": [
         "https://fee.org/media/9636/20130903_rothbarddetail2.jpg?anchor=center&mode=crop&width=900&format=webp&rnd=131303471370000000"
       ],
-      "rewritten_sha256": "66186c9ecc4b92d8e3b445b6698eabcf26a9c0f2b277ab6a0c8326a7f44ca684"
+      "rewritten_sha256": "f3974731fa26b5baf96fb80304ec46f38120ffca6887ce3504aeba701c533590"
     },
     {
       "path": "content/article/why-austrian-economists-are-not-employed-as-policy-advisers.md",
@@ -7168,7 +7155,7 @@
         "https://fee.org/media/42345/house-cats_libertarians.jpg?center=0.4675,0.30666666666666664&mode=crop&width=900&format=webp&rnd=133132555640000000",
         "https://lh3.googleusercontent.com/w7XyHtP2jKro0l1RS8W_uq3VzJzBys2-sHbunhWG31V30TbfkKgBhISTvEtjS5DNnLYKalpcUPUc8gBfrhBWzLY5CIF7j-leI65QU6jO4bLWy8TmT80Q7nq5bvuuswCEs8cJ67lk93CNWRAp81jspwROlPmbYADoENK4Br4ClVx1Miv4-v_AGULk3hG_9g"
       ],
-      "rewritten_sha256": "2cfb79e5e657adfe432d30a39723f5872041ae7f37861fdb61df401b0e9393bc"
+      "rewritten_sha256": "6c383a3c0e4fbc9f02c56392dc1505e1374234d8cd6437287befa3503e00924d"
     },
     {
       "path": "content/article/is-health-insurance-really-insurance.md",
@@ -10661,7 +10648,7 @@
       "embedded": [
         "https://www.aier.org/wp-content/uploads/2021/04/planetb-800x508.jpg"
       ],
-      "rewritten_sha256": "8fb56a2c0cf0d206cc7d6167016079db0e0a9a04c05b4681fc19da3670ad8de6"
+      "rewritten_sha256": "d0a8f12cdb0f2c1b4b362146c86c9674262ca0ed9720fe2c632f98137af25ecb"
     },
     {
       "path": "content/article/on-living-in-harmony-with-nature.md",
@@ -12321,7 +12308,7 @@
       "embedded": [
         "https://cdn.mises.org/styles/slideshow/s3/static-page/img/whiteensign.png?itok=nKV_q_YF"
       ],
-      "rewritten_sha256": "54ca8e3875500d10a71ec4e12dd35692b555e9c9d079eefc18a0d4a9b5fb9b0d"
+      "rewritten_sha256": "fe3edae2ae5fa7a00a00c67fafb7b3f86318e45b564fa87790aa8de8d3dbbb4a"
     },
     {
       "path": "content/article/umnye-computery-ne-zastavyat-socialism-rabotat.md",

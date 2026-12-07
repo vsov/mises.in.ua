@@ -1,6 +1,6 @@
 # Unresolved article images
 
-Localized article/URL pairs: 1126. Unresolved pairs: 142.
+Localized article/URL pairs: 1126. Unresolved pairs: 141.
 
 Archive cutoff: strictly before the article's Hugo date (converted to UTC).
 Original URLs are preserved when downloads fail. Service errors do not prove that no archive capture exists.
@@ -178,16 +178,6 @@ Hugo date: `2024-05-27T13:47:20+03:00`
 ## Почему обычные люди поддерживают тоталитаристов  (часть II)
 
 Article: `content/article/why-ordinary-people-enable-totalitarians-part-2.md`
-Hugo date: `2024-05-15T13:29:05+03:00`
-
-- URL: <https://www.aier.org/wp-content/webpc-passthru.php?src=https://www.aier.org/wp-content/uploads/2023/12/Shutterstock_251930365-1536x975.jpg&nocache=1>
-  Status: `no_usable_capture`
-  Live: ValueError: HTTP 403; curl 0:
-  Archive: No capture found before Hugo date
-
-## Почему обычные люди поддерживают тоталитаристов  (часть II)
-
-Article: `content/article/why-ordinary-people-enable-totalitarians.md`
 Hugo date: `2024-05-15T13:29:05+03:00`
 
 - URL: <https://www.aier.org/wp-content/webpc-passthru.php?src=https://www.aier.org/wp-content/uploads/2023/12/Shutterstock_251930365-1536x975.jpg&nocache=1>
