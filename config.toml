@@ -3,7 +3,6 @@ languageCode = "ru-ru"
 defaultContentLanguage = "ru"
 title = "Liberty Education Project"
 copyright = "Liberty Education Project"
-disableKinds = ["section"]
 ignoreErrors = ["error-remote-getjson"]
 theme = "mises-journal"
 

@@ -1,0 +1,39 @@
+{{ define "main" }}
+  {{ $years := .RegularPages.GroupByDate "2006" }}
+  {{ $months := slice "Январь" "Февраль" "Март" "Апрель" "Май" "Июнь" "Июль" "Август" "Сентябрь" "Октябрь" "Ноябрь" "Декабрь" }}
+  <div class="listing-page listing-page--narrow">
+    <header class="listing-page__header" id="archive-top">
+      <p class="eyebrow">Библиотека</p>
+      <h1>{{ .Title }}</h1>
+      <p>Выберите год и раскройте нужный месяц, чтобы увидеть опубликованные статьи.</p>
+    </header>
+
+    <nav class="topic-cloud topic-cloud--full" aria-label="Годы публикации">
+      {{ range $years }}
+        <a href="#year-{{ .Key }}">{{ .Key }}</a>
+      {{ end }}
+    </nav>
+
+    {{ range $yearIndex, $year := $years }}
+      <section class="archive-year" aria-labelledby="year-{{ $year.Key }}">
+        <div class="archive-year__heading">
+          <h2 id="year-{{ $year.Key }}">{{ $year.Key }}</h2>
+          {{ if $yearIndex }}<a href="#archive-top">К списку годов</a>{{ end }}
+        </div>
+        {{ range $monthIndex, $month := $year.Pages.GroupByDate "1" }}
+          <details class="archive-month"{{ if and (eq $yearIndex 0) (eq $monthIndex 0) }} open{{ end }}>
+            <summary>{{ index $months (sub (int $month.Key) 1) }} <small>({{ len $month.Pages }})</small></summary>
+            <ul>
+              {{ range $month.Pages }}
+                <li>
+                  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01" }}</time>
+                  <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+                </li>
+              {{ end }}
+            </ul>
+          </details>
+        {{ end }}
+      </section>
+    {{ end }}
+  </div>
+{{ end }}
