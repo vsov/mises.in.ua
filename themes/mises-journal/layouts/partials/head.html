@@ -16,6 +16,21 @@
 {{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $pageTitle }} | {{ site.Title }}{{ end }}</title>
+{{ if ne .Kind "404" }}
+  {{ $canonical := .Permalink }}
+  {{ if or .IsHome (eq .Kind "term") }}
+    {{ $pages := .Pages }}
+    {{ if .IsHome }}
+      {{ $pages = where site.RegularPages "Section" "article" }}
+    {{ end }}
+    {{/* Initialize pagination before the body reads the cached pager. */}}
+    {{ $pager := .Paginate $pages }}
+    {{ if gt $pager.PageNumber 1 }}
+      {{ $canonical = $pager.URL | absURL }}
+    {{ end }}
+  {{ end }}
+  <link rel="canonical" href="{{ $canonical }}">
+{{ end }}
 <meta name="description" content="{{ $description }}">
 <meta name="theme-color" content="#f4eee1">
 <link rel="preconnect" href="https://fonts.googleapis.com">

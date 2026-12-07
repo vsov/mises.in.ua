@@ -1,6 +1,6 @@
 {{ define "main" }}
   {{ $pages := where site.RegularPages "Section" "article" }}
-  {{ $paginator := .Paginate $pages }}
+  {{ $paginator := .Paginator }}
   {{ $featured := index $paginator.Pages 0 }}
   {{ $randomPool := after (len $paginator.Pages) $pages }}
   {{ if lt (len $randomPool) 1 }}
