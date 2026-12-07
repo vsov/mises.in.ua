@@ -30,6 +30,10 @@
           {{ .Content }}
         </div>
 
+        {{ if eq .Section "article" }}
+          {{ partial "article-reading.html" . }}
+        {{ end }}
+
         <nav class="article-nav" aria-label="Навигация по статьям">
           {{ with .NextInSection }}
             <a class="article-nav__item" href="{{ .RelPermalink }}">

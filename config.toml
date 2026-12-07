@@ -13,6 +13,15 @@ id = "G-YFHTJJCQLT"
 pagerSize = 14
 path = "page"
 
+[related]
+includeNewer = true
+threshold = 30
+toLower = true
+
+[[related.indices]]
+name = "tags"
+weight = 100
+
 [params]
 subtitle = "Knowledge Is Freedom"
 description = "Библиотека переводных и авторских материалов по австрийской экономической школе, истории свободы и либертарианской философии."

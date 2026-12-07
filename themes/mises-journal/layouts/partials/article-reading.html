@@ -1,0 +1,83 @@
+{{- $slug := .File.ContentBaseName -}}
+{{- $excluded := slice $slug -}}
+{{- $titles := slice (.Title | lower) -}}
+{{- range hugo.Data.article_series -}}
+  {{- $current := $slug -}}
+  {{- with .alternate -}}
+    {{- with index . $slug -}}
+      {{- $current = . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if in .parts $current -}}
+    {{- $parts := slice -}}
+    {{- $excluded = $excluded | append .parts -}}
+    {{- range $alternate, $_ := .alternate -}}
+      {{- $excluded = $excluded | append $alternate -}}
+    {{- end -}}
+    {{- range .parts -}}
+      {{- with site.GetPage (printf "/article/%s" .) -}}
+        {{- $parts = $parts | append . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if gt (len $parts) 1 }}
+      <section class="article-reading" aria-labelledby="article-series">
+        <p class="eyebrow">Цикл статей</p>
+        <h2 id="article-series">{{ .title }}</h2>
+        <ul class="article-reading__list">
+          {{ range $parts }}
+            <li>
+              {{ if eq .File.ContentBaseName $current }}
+                <span aria-current="page">{{ .LinkTitle }}</span>
+                <small>Вы здесь</small>
+              {{ else }}
+                <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+              {{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </section>
+    {{- end -}}
+    {{- break -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $authors := .Params.authors -}}
+{{- if not $authors -}}
+  {{- with .Params.author -}}
+    {{- $authors = slice . -}}
+  {{- end -}}
+{{- end -}}
+{{- $authorTags := slice -}}
+{{- range $authors -}}
+  {{- $name := . | lower | strings.TrimSpace -}}
+  {{- with split $name " " -}}
+    {{- $authorTags = $authorTags | append $name (index (last 1 .) 0) -}}
+  {{- end -}}
+{{- end -}}
+{{- $topics := complement $authorTags (apply (.Params.tags | default slice) "lower" ".") -}}
+{{- $related := slice -}}
+{{- if $topics -}}
+  {{- $articles := where site.RegularPages "Section" "article" -}}
+  {{- range $articles.Related $ -}}
+    {{- $title := .Title | lower -}}
+    {{- if and (not (in $excluded .File.ContentBaseName)) (not (in $titles $title)) -}}
+      {{- if intersect $topics (apply (.Params.tags | default slice) "lower" ".") -}}
+        {{- $related = $related | append . -}}
+        {{- $titles = $titles | append $title -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if ge (len $related) 4 -}}
+      {{- break -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $related }}
+  <section class="article-reading" aria-labelledby="article-related">
+    <h2 id="article-related">По теме</h2>
+    <ul class="article-reading__list">
+      {{ range . }}
+        <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+      {{ end }}
+    </ul>
+  </section>
+{{- end -}}

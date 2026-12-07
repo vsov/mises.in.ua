@@ -354,6 +354,7 @@ iframe {
 .article-card,
 .article-body,
 .article-toc,
+.article-reading,
 .article-nav__item {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -747,6 +748,34 @@ iframe {
   border-top: 1px solid var(--border);
   color: var(--muted);
   font-size: 0.96rem;
+}
+
+.article-reading {
+  margin-top: 1rem;
+  padding: clamp(1rem, 2.5vw, 1.6rem);
+}
+
+.article-reading h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+
+.article-reading__list {
+  display: grid;
+  gap: 0.55rem;
+  padding-left: 1.25rem;
+  margin: 0.85rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.article-reading__list [aria-current="page"] {
+  font-weight: 700;
+}
+
+.article-reading__list small {
+  color: var(--muted);
+  font-family: "Manrope", sans-serif;
+  margin-left: 0.45rem;
 }
 
 .article-nav {
