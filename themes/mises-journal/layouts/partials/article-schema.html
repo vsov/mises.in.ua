@@ -1,0 +1,49 @@
+{{- $publisher := dict "@type" "Organization" "name" site.Title "url" site.BaseURL -}}
+{{- $article := dict
+  "@context" "https://schema.org"
+  "@type" "Article"
+  "headline" .Title
+  "mainEntityOfPage" .Permalink
+  "inLanguage" .Language.Lang
+  "publisher" $publisher
+-}}
+{{- $published := .PublishDate -}}
+{{- if $published.IsZero -}}
+  {{- $published = .Date -}}
+{{- end -}}
+{{- if not $published.IsZero -}}
+  {{- $article = merge $article (dict "datePublished" ($published.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+{{- if .Lastmod.After $published -}}
+  {{- $article = merge $article (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+{{- $authors := .Params.authors -}}
+{{- if not $authors -}}
+  {{- with .Params.author -}}
+    {{- $authors = slice . -}}
+  {{- end -}}
+{{- end -}}
+{{- $authorURLs := dict -}}
+{{- range .GetTerms "authors" -}}
+  {{- $authorURLs = merge $authorURLs (dict (.Title | strings.TrimSpace | lower) .Permalink) -}}
+{{- end -}}
+{{- $people := slice -}}
+{{- range $authors -}}
+  {{- with strings.TrimSpace . -}}
+    {{- $person := dict "@type" "Person" "name" . -}}
+    {{- with index $authorURLs (. | lower) -}}
+      {{- $person = merge $person (dict "url" .) -}}
+    {{- end -}}
+    {{- $people = $people | append $person -}}
+  {{- end -}}
+{{- end -}}
+{{- with $people -}}
+  {{- $article = merge $article (dict "author" .) -}}
+{{- end -}}
+{{- with partial "article-image-src.html" . -}}
+  {{- $src := htmlUnescape . -}}
+  {{- if and (hasPrefix $src "/images/") (fileExists (printf "static%s" $src)) -}}
+    {{- $article = merge $article (dict "image" (slice ($src | absURL))) -}}
+  {{- end -}}
+{{- end }}
+<script type="application/ld+json">{{ $article }}</script>

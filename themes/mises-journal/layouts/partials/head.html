@@ -1,7 +1,7 @@
 {{ $pageTitle := .Title }}
-{{ if or (eq .Title "Tags") (and (or (eq .Kind "term") (eq .Kind "taxonomy")) (eq .Data.Plural "tags")) }}
-  {{ $pageTitle = "Теги" }}
-{{ else if or (eq .Title "Authors") (and (or (eq .Kind "term") (eq .Kind "taxonomy")) (eq .Data.Plural "authors")) }}
+{{ $isTagTerm := and (eq .Kind "term") (eq .Data.Plural "tags") }}
+{{ $isTagIndex := and (eq .Kind "taxonomy") (eq .Data.Plural "tags") }}
+{{ if and (or (eq .Kind "term") (eq .Kind "taxonomy")) (eq .Data.Plural "authors") }}
   {{ $pageTitle = "Авторы" }}
 {{ end }}
 {{ $description := site.Params.description }}
@@ -9,6 +9,31 @@
   {{ $description = .Params.description }}
 {{ else if .IsPage }}
   {{ $description = partial "excerpt.html" . }}
+{{ else if $isTagTerm }}
+  {{ $description = printf "Подборка по тегу «%s»: переводы и оригинальные статьи в библиотеке Liberty Education Project, от новых публикаций к ранним." .Title }}
+{{ else if $isTagIndex }}
+  {{ $description = "Предметный указатель Liberty Education Project: найдите статьи об австрийской школе экономики, истории свободы и либертарианстве по теме." }}
+{{ end }}
+{{ if $isTagTerm }}
+  {{ $pageTitle = printf "%s: статьи" .Title }}
+{{ else if $isTagIndex }}
+  {{ $pageTitle = "Темы и теги статей" }}
+{{ end }}
+{{ $canonical := .Permalink }}
+{{ if or .IsHome (eq .Kind "term") }}
+  {{ $pages := .Pages }}
+  {{ if .IsHome }}
+    {{ $pages = where site.RegularPages "Section" "article" }}
+  {{ end }}
+  {{/* Initialize pagination before the body reads the cached pager. */}}
+  {{ $pager := .Paginate $pages }}
+  {{ if gt $pager.PageNumber 1 }}
+    {{ $canonical = $pager.URL | absURL }}
+    {{ if $isTagTerm }}
+      {{ $pageTitle = printf "%s · страница %d" $pageTitle $pager.PageNumber }}
+      {{ $description = printf "%s Страница %d." $description $pager.PageNumber }}
+    {{ end }}
+  {{ end }}
 {{ end }}
 <meta charset="utf-8">
 {{ if hugo.IsProduction }}
@@ -17,21 +42,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $pageTitle }} | {{ site.Title }}{{ end }}</title>
 {{ if ne .Kind "404" }}
-  {{ $canonical := .Permalink }}
-  {{ if or .IsHome (eq .Kind "term") }}
-    {{ $pages := .Pages }}
-    {{ if .IsHome }}
-      {{ $pages = where site.RegularPages "Section" "article" }}
-    {{ end }}
-    {{/* Initialize pagination before the body reads the cached pager. */}}
-    {{ $pager := .Paginate $pages }}
-    {{ if gt $pager.PageNumber 1 }}
-      {{ $canonical = $pager.URL | absURL }}
-    {{ end }}
-  {{ end }}
   <link rel="canonical" href="{{ $canonical }}">
 {{ end }}
 <meta name="description" content="{{ $description }}">
+{{ if and .IsPage (eq .Section "article") }}
+  {{ partial "article-schema.html" . }}
+{{ end }}
 <meta name="theme-color" content="#f4eee1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +59,7 @@
 {{ end }}
 {{ template "_internal/opengraph.html" . }}
 {{ template "_internal/twitter_cards.html" . }}
-{{ if or (eq $pageTitle "Теги") (eq $pageTitle "Авторы") }}
+{{ if or $isTagIndex (eq $pageTitle "Авторы") }}
   <meta property="og:title" content="{{ $pageTitle }}">
   <meta name="twitter:title" content="{{ $pageTitle }}">
 {{ end }}

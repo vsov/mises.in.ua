@@ -1,0 +1,6 @@
+{{- $images := findRESubmatch `<img\b[^>]*?\s+src="([^"]+)"` .Content 1 -}}
+{{- $src := "" -}}
+{{- with index $images 0 -}}
+  {{- $src = index . 1 -}}
+{{- end -}}
+{{- return $src -}}
