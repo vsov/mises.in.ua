@@ -1,0 +1,24 @@
+{{- $url := .Permalink -}}
+{{- $shareQuery := querify "text" .Title "url" $url -}}
+{{- $viber := printf "viber://forward?%s" (querify "text" $url) | safeURL -}}
+<section class="article-share" aria-labelledby="article-share-heading">
+  <h2 id="article-share-heading">Поделиться статьёй</h2>
+  <div class="article-share__actions">
+    <a class="button-link" href="{{ printf "https://t.me/share/url?%s" $shareQuery }}" target="_blank" rel="noopener noreferrer">Telegram</a>
+    <a class="button-link" href="{{ printf "https://www.facebook.com/sharer/sharer.php?%s" (querify "u" $url) }}" target="_blank" rel="noopener noreferrer">Facebook</a>
+    <button type="button" class="button-link" data-share-copy hidden>Копировать ссылку</button>
+    <a class="button-link article-share__viber" href="{{ $viber }}">Viber</a>
+    <details class="article-share__more">
+      <summary class="button-link">Ещё</summary>
+      <div class="article-share__secondary">
+        <a class="button-link" href="{{ printf "https://www.threads.com/intent/post?%s" $shareQuery }}" target="_blank" rel="noopener noreferrer">Threads</a>
+        <a class="button-link" href="{{ printf "https://twitter.com/intent/tweet?%s" $shareQuery }}" target="_blank" rel="noopener noreferrer">X</a>
+      </div>
+    </details>
+  </div>
+  <input type="url" value="{{ $url }}" aria-label="Ссылка на статью" data-share-url readonly hidden>
+  <p class="article-share__status" role="status"></p>
+</section>
+{{- with resources.Get "js/article-share.js" | minify | fingerprint }}
+  <script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous"></script>
+{{- end }}

@@ -31,6 +31,7 @@
         </div>
 
         {{ if eq .Section "article" }}
+          {{ partial "article-share.html" . }}
           {{ partial "article-reading.html" . }}
         {{ end }}
 
