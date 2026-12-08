@@ -6,4 +6,4 @@
 {{- else -}}
   {{- $excerpt = .Summary | plainify -}}
 {{- end -}}
-{{- $excerpt | strings.TrimSpace | truncate 260 -}}
+{{- $excerpt | htmlUnescape | strings.TrimSpace | truncate 260 -}}
