@@ -36,7 +36,10 @@
   {{ end }}
 {{ end }}
 <meta charset="utf-8">
-{{ if hugo.IsProduction }}
+{{ if eq .Type "search" }}
+  <meta name="robots" content="noindex, follow">
+  <meta name="referrer" content="no-referrer">
+{{ else if hugo.IsProduction }}
   {{ partial "google_analytics.html" . }}
 {{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">

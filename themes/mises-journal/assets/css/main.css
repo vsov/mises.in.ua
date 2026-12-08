@@ -535,6 +535,73 @@ iframe {
   margin: 0 auto;
 }
 
+.archive-search__form,
+.archive-search__results ol {
+  display: grid;
+  gap: 1rem;
+}
+
+.archive-search__query,
+.archive-search__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+}
+
+.archive-search__form label {
+  flex: 1 1 12rem;
+  min-width: 0;
+  display: grid;
+  gap: 0.3rem;
+  font-family: "Manrope", sans-serif;
+}
+
+.archive-search__form :is(input, select) {
+  width: 100%;
+  min-height: 2.8rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.65rem;
+  background: var(--surface-strong);
+  color: inherit;
+  font: inherit;
+}
+
+.archive-search__form select {
+  text-overflow: ellipsis;
+}
+
+.archive-search__results ol {
+  padding-left: 1.5rem;
+}
+
+.archive-search__results li {
+  overflow-wrap: anywhere;
+}
+
+.archive-search__results li a {
+  font-weight: 700;
+}
+
+.archive-search__results li p {
+  margin: 0.35rem 0 0;
+}
+
+.archive-search__byline {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.archive-search__results mark {
+  background: var(--accent-soft);
+  color: inherit;
+}
+
+.archive-search [hidden] {
+  display: none;
+}
+
 .archive-year {
   min-width: 0;
 }

@@ -8,7 +8,7 @@
   <span>
     {{- range $index, $author := . -}}
       {{- if gt $index 0 }}, {{ end -}}
-      <a href="{{ "/authors/" | relLangURL }}{{ $author | urlize }}/">{{ $author }}</a>
+      <a href="{{ "/authors/" | relLangURL }}{{ $author | urlize }}/" data-pagefind-filter="author">{{ $author }}</a>
     {{- end -}}
   </span>
 {{- end -}}

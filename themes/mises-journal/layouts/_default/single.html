@@ -5,10 +5,10 @@
       <div class="article-hero__inner">
         <div class="article-hero__copy">
           <p class="eyebrow">Статья</p>
-          <h1>{{ .Title }}</h1>
+          <h1 data-pagefind-body data-pagefind-weight="5" data-pagefind-meta="title">{{ .Title }}</h1>
           <div class="meta-row">
-            {{ partial "author-links.html" . }}
-            <span>{{ .Date.Format "02.01.2006" }}</span>
+            <span data-pagefind-body data-pagefind-weight="2">{{ partial "author-links.html" . }}</span>
+            <time datetime="{{ .Date.Format "2006-01-02" }}" data-pagefind-filter="year:{{ .Date.Format "2006" }}" data-pagefind-sort="date[datetime]">{{ .Date.Format "02.01.2006" }}</time>
             <span>{{ .ReadingTime }} мин чтения</span>
             {{ with .WordCount }}<span>{{ . }} слов</span>{{ end }}
           </div>
@@ -26,7 +26,7 @@
           </details>
         {{ end }}
 
-        <div class="article-body prose">
+        <div class="article-body prose" data-pagefind-body>
           {{ .Content }}
         </div>
 

@@ -1,0 +1,38 @@
+{{ define "main" }}
+  <section class="listing-page listing-page--narrow archive-search" data-index="{{ "pagefind/index.json" | relURL }}">
+    <header class="listing-page__header">
+      <p class="eyebrow">Библиотека</p>
+      <h1>{{ .Title }}</h1>
+      <p>Ищите по текстам статей или выберите автора, тег и год публикации.</p>
+    </header>
+    <form class="archive-search__form" action="{{ .RelPermalink }}" method="get">
+      <div class="archive-search__query">
+        <label>Запрос
+          <input type="search" name="q" maxlength="240" enterkeyhint="search">
+        </label>
+        <button type="submit" class="button-link" disabled>Найти</button>
+      </div>
+      <div class="archive-search__filters">
+        <label>Автор
+          <select name="author" disabled><option value="">Все авторы</option></select>
+        </label>
+        <label>Тег
+          <select name="tag" disabled><option value="">Все теги</option></select>
+        </label>
+        <label>Год
+          <select name="year" disabled><option value="">Все годы</option></select>
+        </label>
+      </div>
+    </form>
+    <div class="archive-search__results">
+      <p role="status">Загрузка поиска…</p>
+      <ol></ol>
+      <button type="button" class="button-link" data-search-more hidden>Показать ещё</button>
+    </div>
+    <p><a href="{{ "article/" | relURL }}">Открыть архив по годам и месяцам</a></p>
+    <noscript><p>Для полнотекстового поиска нужен JavaScript. Без него доступен архив статей.</p></noscript>
+  </section>
+  {{ with resources.Get "js/archive-search.js" | minify | fingerprint }}
+    <script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous"></script>
+  {{ end }}
+{{ end }}

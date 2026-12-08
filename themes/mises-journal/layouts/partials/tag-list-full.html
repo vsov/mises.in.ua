@@ -1,7 +1,7 @@
 {{ with .GetTerms "tags" }}
   <div class="tag-list">
     {{ range . }}
-      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+      <a href="{{ .RelPermalink }}" data-pagefind-filter="tag">{{ .LinkTitle }}</a>
     {{ end }}
   </div>
 {{ end }}
