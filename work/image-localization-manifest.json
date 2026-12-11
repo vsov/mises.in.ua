@@ -13637,6 +13637,21 @@
       "unmatched": [],
       "source_sha256": "e542ab5be0bd6a4819f4bf4e7688289af79c7fa08da6ac81f888114784bf0088",
       "rewritten_sha256": "ec8490d6925d8f688c4099055400163a765ce870dd5ce2389cc454a788c46391"
+    },
+    {
+      "path": "content/article/society-government-did-not-create.md",
+      "title": "Общество, которое не было создано государством",
+      "date": "2026-12-11T01:23:46+03:00",
+      "permalink": "https://mises.in.ua/article/society-government-did-not-create/",
+      "embedded": [
+        "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-11/AdobeStock_Society.jpeg.webp?h=877d4639&itok=-viuk5qt"
+      ],
+      "urls": [
+        "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-11/AdobeStock_Society.jpeg.webp?h=877d4639&itok=-viuk5qt"
+      ],
+      "unmatched": [],
+      "source_sha256": "a43b8798cdbc19517f0cf66d12e8324c3f76a9b4adc51515e7d9ba56e099c6cf",
+      "rewritten_sha256": "d90c63b00153fd29d9e21953c9aed7b61f614588c32125090d9bf247526dc99d"
     }
   ],
   "results": {
@@ -37562,6 +37577,15 @@
         "bytes": 2866,
         "source": "live",
         "download_url": "https://cdn.mises.org/styles/responsive_4_3_380w/s3/static-page/img/ballot1_0.PNG.webp?itok=aNViRp8v"
+      }
+    },
+    "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-11/AdobeStock_Society.jpeg.webp?h=877d4639&itok=-viuk5qt": {
+      "live": {
+        "local_url": "/images/articles/44ff2732d7d80a20011663217d570c00aadb72dba2942e6c9859b1ed3aca2889.webp",
+        "sha256": "44ff2732d7d80a20011663217d570c00aadb72dba2942e6c9859b1ed3aca2889",
+        "bytes": 14504,
+        "source": "live",
+        "download_url": "https://cdn.mises.org/styles/responsive_4_3_380w/s3/images/2026-11/AdobeStock_Society.jpeg.webp?h=877d4639&itok=-viuk5qt"
       }
     }
   }
